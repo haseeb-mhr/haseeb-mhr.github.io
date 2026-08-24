@@ -1,79 +1,25 @@
 /**
- * Muhammad Haseeb - CV / Portfolio
- * Theme toggle, back-to-top, nav auto-collapse, footer year.
+ * Muhammad Haseeb - CV
+ *
+ * Site-specific behaviour only. Nav, scroll-spy, scroll-top, AOS, typed.js and
+ * the stat counters are all main.js/template concerns.
+ *
+ * Loaded BEFORE main.js on purpose: main.js constructs PureCounter as it runs,
+ * and PureCounter reads data-purecounter-end at that moment. Rewriting the
+ * attribute here means the counters animate to a value computed today.
  */
 (function () {
   "use strict";
-
-  /* ---------- Colour theme (persisted, falls back to OS preference) ---------- */
-  var root = document.documentElement;
-  var toggle = document.getElementById("themeToggle");
-  var icon = document.getElementById("themeIcon");
-
-  function applyTheme(theme) {
-    root.setAttribute("data-bs-theme", theme);
-    if (icon) {
-      icon.className = theme === "dark" ? "bi bi-sun" : "bi bi-moon-stars";
-    }
-  }
-
-  var stored = null;
-  try {
-    stored = localStorage.getItem("cv-theme");
-  } catch (e) {
-    /* storage unavailable (private mode) - fall through to OS preference */
-  }
-
-  var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  applyTheme(stored || (prefersDark ? "dark" : "light"));
-
-  if (toggle) {
-    toggle.addEventListener("click", function () {
-      var next = root.getAttribute("data-bs-theme") === "dark" ? "light" : "dark";
-      applyTheme(next);
-      try {
-        localStorage.setItem("cv-theme", next);
-      } catch (e) {
-        /* ignore */
-      }
-    });
-  }
-
-  /* ---------- Back to top ---------- */
-  var backToTop = document.getElementById("backToTop");
-
-  function toggleBackToTop() {
-    if (!backToTop) return;
-    backToTop.classList.toggle("show", window.scrollY > 400);
-  }
-
-  window.addEventListener("scroll", toggleBackToTop);
-  toggleBackToTop();
-
-  if (backToTop) {
-    backToTop.addEventListener("click", function () {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-  }
-
-  /* ---------- Collapse the mobile nav after picking a link ---------- */
-  var navLinks = document.getElementById("navLinks");
-  document.querySelectorAll("#navMain .nav-link").forEach(function (link) {
-    link.addEventListener("click", function () {
-      if (navLinks && navLinks.classList.contains("show")) {
-        bootstrap.Collapse.getOrCreateInstance(navLinks).hide();
-      }
-    });
-  });
 
   /* ---------- Footer year ---------- */
   var year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 
   /* ---------- Evergreen durations ----------
-     Anything stated as "N years" carries data-years-since="YYYY-MM" and is recomputed
-     on load, so tenure and experience counts never go stale. The markup holds the
-     value that was correct when written, which stands in if this script never runs. */
+     Anything stated as "N years" carries data-years-since="YYYY-MM" and is
+     recomputed on load, so tenure and experience counts never go stale. The
+     markup holds the value that was correct when written, which stands in if
+     this script never runs. */
   function completedYearsSince(yearMonth) {
     var parts = yearMonth.split("-");
     var now = new Date();
@@ -85,6 +31,7 @@
 
   document.querySelectorAll("[data-years-since]").forEach(function (el) {
     var years = completedYearsSince(el.getAttribute("data-years-since"));
+
     switch (el.getAttribute("data-format")) {
       case "plus":
         el.textContent = years + "+";
@@ -95,5 +42,27 @@
       default:
         el.textContent = String(years);
     }
+
+    // Hero stats are also PureCounter targets; keep the animation's end value
+    // in step with the computed figure.
+    if (el.hasAttribute("data-purecounter-end")) {
+      el.setAttribute("data-purecounter-end", String(years));
+    }
+  });
+
+  /* ---------- AOS failure fallback ----------
+     Every section carries data-aos, and AOS holds those elements at opacity 0
+     until it reveals them. If AOS is blocked, fails, or never initialises, the
+     entire CV renders blank -- so if anything is still uninitialised shortly
+     after load, drop the attribute and show the content unanimated.
+     (Scripting-off is covered by the <noscript> block in the document head.) */
+  window.addEventListener("load", function () {
+    setTimeout(function () {
+      var stuck = document.querySelectorAll("[data-aos]:not(.aos-init)");
+      if (!stuck.length) return;
+      stuck.forEach(function (el) {
+        el.removeAttribute("data-aos");
+      });
+    }, 1500);
   });
 })();

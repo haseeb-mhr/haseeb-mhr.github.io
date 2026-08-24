@@ -1,0 +1,258 @@
+/**
+ * Site-specific adaptations of the BootstrapMade "Style" template.
+ *
+ * main.css is kept byte-identical to the template so it can be dropped in again
+ * on a template update. Everything below is either (a) a slot this CV needs that
+ * the template has no class for, or (b) a template treatment re-scoped because
+ * the block it was written for is not used here. Nothing here restyles the
+ * template's own look -- it reuses the same variables and idioms.
+ */
+
+/*--------------------------------------------------------------
+# Hero
+--------------------------------------------------------------*/
+
+/* The template hero goes straight into the title; this CV leads with the
+   job grade above it. */
+.hero .hero-eyebrow {
+  font-family: var(--nav-font);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  margin-bottom: 0.75rem;
+}
+
+/* The template has one paragraph slot (.lead). This CV has a headline *and* a
+   longer profile summary, so the summary gets its own quieter treatment. */
+.hero .hero-summary {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  margin-bottom: 2.5rem;
+}
+
+.hero .lead {
+  margin-bottom: 1rem;
+}
+
+/* Stands in for .hero-main-image: there is no photograph, so the initials fill
+   the same square the template's image occupies, with the same overlay behind. */
+.hero .hero-monogram {
+  position: relative;
+  z-index: 2;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--accent-color), color-mix(in srgb, var(--accent-color), var(--heading-color) 35%));
+  color: var(--contrast-color);
+  font-family: var(--heading-font);
+  font-size: clamp(3.5rem, 9vw, 5.5rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  box-shadow: 0 20px 60px color-mix(in srgb, var(--default-color), transparent 85%);
+}
+
+/* PureCounter overwrites the text of the span it animates, so a trailing "+"
+   has to sit in a sibling element. Matches the .purecounter type exactly. */
+.hero .hero-stats .stat-item .stat-value-row {
+  display: flex;
+  align-items: baseline;
+}
+
+.hero .hero-stats .stat-item .stat-plus,
+.hero .hero-stats .stat-item .stat-static {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent-color);
+}
+
+@media (max-width: 991px) {
+  .hero .hero-content {
+    padding-bottom: 20px;
+  }
+
+  .hero .image-container {
+    margin-inline: auto;
+  }
+}
+
+/*--------------------------------------------------------------
+# About
+--------------------------------------------------------------*/
+
+/* The accomplishments list has no dates, so the .year slot carries an icon
+   instead of a number. Sized to match the .year type it replaces. */
+.about-content .journey-timeline .timeline-item .year i {
+  font-size: 22px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent-color), transparent 88%);
+}
+
+.about-content .journey-timeline .timeline-item .year {
+  min-width: 44px;
+  margin-right: 16px;
+}
+
+/* The template reserves 120px of .intro for body copy. The right-hand column's
+   intro is a heading only, so that reservation just opens a gap. */
+.about .about-content .intro.intro-heading-only {
+  min-height: 0;
+  margin-bottom: 20px;
+}
+
+.about .about-content .intro h2 {
+  font-size: 1.75rem;
+}
+
+/*--------------------------------------------------------------
+# Skills
+--------------------------------------------------------------*/
+
+/* The template's badge treatment lives at
+   .skills .skills-summary .skills-badges .badge-list .skill-badge -- a block this
+   layout does not use. The skills here are named capabilities, not percentages,
+   so the same badge look is re-scoped onto .skill-card. */
+.skills .skills-grid .skill-card .badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills .skills-grid .skill-card .badge-list .skill-badge {
+  background: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: color-mix(in srgb, var(--heading-color), transparent 5%);
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 80%);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: 0.3s;
+}
+
+.skills .skills-grid .skill-card:hover .badge-list .skill-badge {
+  border-color: color-mix(in srgb, var(--accent-color), transparent 60%);
+}
+
+/* The first badge in each card is the headline skill for that group. */
+.skills .skills-grid .skill-card .badge-list .skill-badge:first-child {
+  background: linear-gradient(45deg, var(--accent-color), color-mix(in srgb, var(--accent-color), var(--heading-color) 20%));
+  color: var(--contrast-color);
+  border-color: transparent;
+}
+
+/*--------------------------------------------------------------
+# CV download cards
+--------------------------------------------------------------*/
+
+/* Reuses .skill-card, which has no body-copy or button slot of its own. */
+.skills .skills-grid .cv-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.skills .skills-grid .cv-card p {
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  font-size: 15px;
+  line-height: 1.6;
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+}
+
+.skills .skills-grid .cv-card .btn {
+  align-self: flex-start;
+  background-color: var(--accent-color);
+  color: var(--contrast-color);
+  padding: 0.7rem 1.5rem;
+  border-radius: 2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: 0.3s;
+}
+
+.skills .skills-grid .cv-card .btn:hover {
+  background-color: color-mix(in srgb, var(--accent-color), var(--heading-color) 25%);
+}
+
+/*--------------------------------------------------------------
+# Resume
+--------------------------------------------------------------*/
+
+/* A standing remit for a role, above its bullet list. */
+.resume .experience-section .experience-cards .experience-card .card-body .role-note {
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--accent-color);
+  color: color-mix(in srgb, var(--default-color), transparent 15%);
+  margin-bottom: 1rem;
+}
+
+/* Dates here are longer than the template's bare years, so let them wrap
+   instead of squeezing the role title. */
+.resume .experience-section .experience-cards .experience-card .card-header .duration {
+  white-space: normal;
+  text-align: right;
+  flex-shrink: 0;
+  max-width: 45%;
+}
+
+@media (max-width: 576px) {
+  .resume .experience-section .experience-cards .experience-card .card-header .duration {
+    text-align: left;
+    max-width: 100%;
+  }
+}
+
+/* The Projects section reuses the .resume treatment; its section title carries a
+   lead line, which the template's .section-title p already styles. */
+
+/*--------------------------------------------------------------
+# Contact
+--------------------------------------------------------------*/
+
+.contact .info-box .info-item .content p a {
+  color: inherit;
+}
+
+.contact .info-box .info-item .content p a:hover {
+  color: var(--accent-color);
+}
+
+/* The template's form is replaced by direct calls to action -- GitHub Pages
+   cannot run the PHP handler the form posts to. */
+.contact .contact-form .contact-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.contact .contact-form .btn.btn-alt {
+  background-color: transparent;
+  color: var(--accent-color);
+  border: 2px solid var(--accent-color);
+}
+
+.contact .contact-form .btn.btn-alt:hover {
+  background-color: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+/*--------------------------------------------------------------
+# Footer
+--------------------------------------------------------------*/
+
+.footer .footer-role {
+  margin-bottom: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+}

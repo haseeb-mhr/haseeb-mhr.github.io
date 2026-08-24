@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="light">
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
@@ -11,454 +11,489 @@
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Muhammad Haseeb - Software Engineer (L4)">
-  <meta property="og:description" content="Senior Software Engineer specialising in Golang and .NET backend and cloud-native development, and language owner for APIMatic's Go and Python SDK generators.">
+  <meta property="og:description" content="Senior Software Engineer specialising in Golang and .NET backend and cloud-native development, and language owner for APIMatic&#39;s Go and Python SDK generators.">
   <meta property="og:url" content="https://haseeb-mhr.github.io/">
   <meta property="og:site_name" content="Muhammad Haseeb - CV">
-  <meta name="theme-color" content="#0d6efd">
+  <meta name="theme-color" content="#065cc2">
 
+  <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
+  <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300;1,400&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
+  <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/css/cv.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <!-- Site-specific adaptations of the template -->
+  <link href="assets/css/custom.css" rel="stylesheet">
+
+  <!-- AOS holds every [data-aos] element at opacity:0 until it animates them in.
+       With scripting off that is the whole page, so reveal it up front. cv.js
+       carries the same fallback for the case where AOS fails to initialise. -->
+  <noscript>
+    <style>
+      [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    </style>
+  </noscript>
+
+  <!-- =======================================================
+  * Template Name: Style
+  * Template URL: https://bootstrapmade.com/style-bootstrap-portfolio-template/
+  * Updated: Jul 02 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
 </head>
 
-<body data-bs-spy="scroll" data-bs-target="#navMain" data-bs-root-margin="0px 0px -55%" tabindex="0">
+<body class="index-page">
 
-  <!-- ======= Navbar ======= -->
-  <nav class="navbar navbar-expand-lg border-bottom sticky-top py-2">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="#home">Muhammad Haseeb</a>
-      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navLinks">
-        <ul class="navbar-nav ms-auto align-items-lg-center" id="navMain">
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-          <li class="nav-item"><a class="nav-link" href="#cv">CV</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-          <li class="nav-item ms-lg-3">
-            <button class="btn btn-sm btn-outline-secondary" id="themeToggle" type="button" aria-label="Toggle colour theme">
-              <i class="bi bi-moon-stars" id="themeIcon"></i>
-            </button>
-          </li>
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center"></a>
+
+      <nav id="navmenu" class="navmenu">
+
+        <div class="profile-img">
+          <img src="assets/img/person/icon.jpeg" alt="Muhammad Haseeb" class="img-fluid rounded-circle">
+        </div>
+
+        <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+          <h1 class="sitename">Muhammad Haseeb</h1>
+        </a>
+
+        <div class="social-links text-center">
+          <a href="https://github.com/haseeb-mhr" class="github" target="_blank" rel="noopener"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/haseeb-mhr" class="linkedin" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.facebook.com/muhammadhaseebisb" class="facebook" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a>
+        </div>
+
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#cv">CV</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
-    </div>
-  </nav>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
 
-  <!-- ======= Hero ======= -->
-  <header id="home" class="hero py-5">
-    <div class="container py-4">
-      <div class="row g-4 g-lg-5 align-items-center">
-        <div class="col-lg-7">
-          <div class="hero-monogram mb-4">MH</div>
-          <p class="eyebrow mb-2">Software Engineer (L4)</p>
-          <h1 class="display-5 fw-bold mb-3">Golang &amp; .NET backend engineer building cloud-native platforms and multi-language SDKs</h1>
-          <p class="lead mb-4">
-            Senior Software Engineer with <span data-years-since="2020-08">6</span> years of experience in
-            backend and cloud-native development, leading production system revamps using microservices,
-            RESTful APIs, and Clean Architecture. Language owner for APIMatic's Go and Python SDK
-            generators. Skilled in scalable API design, Go modules, CI/CD automation, and leveraging AI
-            tools like GitHub Copilot and Claude Code to accelerate development and design for
-            international, remote-first teams.
-          </p>
-          <div class="d-flex flex-wrap gap-2 mb-4">
-            <a href="#experience" class="btn btn-primary px-3"><i class="bi bi-briefcase me-2"></i>View Experience</a>
-            <a href="#cv" class="btn btn-outline-primary px-3"><i class="bi bi-download me-2"></i>Download CV</a>
-            <a href="#contact" class="btn btn-outline-secondary px-3"><i class="bi bi-chat-dots me-2"></i>Get in Touch</a>
-          </div>
-          <div class="row row-cols-3 g-3" style="max-width: 30rem;">
-            <div class="col">
-              <div class="stat-value" data-years-since="2020-08" data-format="plus">6+</div>
-              <div class="stat-label">Years of experience</div>
-            </div>
-            <div class="col">
-              <div class="stat-value" data-years-since="2022-06" data-format="plus">4+</div>
-              <div class="stat-label">Years at APIMatic</div>
-            </div>
-            <div class="col">
-              <div class="stat-value">3.37</div>
-              <div class="stat-label">BSCS CGPA</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-5">
-          <div class="card shadow-sm">
-            <div class="card-body p-4">
-              <h2 class="h6 text-uppercase text-body-secondary fw-bold mb-3" style="letter-spacing:.1em;">Quick Info</h2>
-              <a class="contact-link" href="mailto:mhaseebrwp@gmail.com">
-                <i class="bi bi-envelope"></i>
-                <span>mhaseebrwp@gmail.com</span>
-              </a>
-              <a class="contact-link" href="tel:+923325524277">
-                <i class="bi bi-telephone"></i>
-                <span>+92 332 5524277</span>
-              </a>
-              <a class="contact-link" href="https://github.com/haseeb-mhr" target="_blank" rel="noopener">
-                <i class="bi bi-github"></i>
-                <span>github.com/haseeb-mhr</span>
-              </a>
-              <a class="contact-link" href="https://www.linkedin.com/in/haseeb-mhr" target="_blank" rel="noopener">
-                <i class="bi bi-linkedin"></i>
-                <span>linkedin.com/in/haseeb-mhr</span>
-              </a>
-              <div class="contact-link">
-                <i class="bi bi-geo-alt"></i>
-                <span>Pakistan &middot; Remote &middot; Open to Relocate</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
     </div>
   </header>
 
-  <main>
+  <main class="main">
 
-    <!-- ======= About ======= -->
-    <section id="about" class="py-5">
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
       <div class="container">
-        <h2 class="section-title">About</h2>
-        <div class="row g-4">
-          <div class="col-lg-7">
-            <p>
-              I design and modernize backend platforms with Clean Architecture, microservices, and cloud
-              automation. At APIMatic I lead the modernization and refactoring of core backend systems -
-              Golang microservices on one side, a .NET 10 / ASP.NET Core product revamp on the other -
-              delivering high-performance REST APIs, reusable SDK libraries, and event-driven workflows
-              that enterprise clients depend on. I own the Go and Python SDK generators, and ship
-              cross-language features - webhooks and callbacks, pagination, multiple authentication -
-              into the code generator that produces SDKs in Go, Python, Java, and C#.
-            </p>
-            <p class="mb-0">
-              Alongside the platform work I build MCP servers in TypeScript, streamline CI/CD pipelines with
-              GitHub Actions, author RFCs for new SDK capabilities, and mentor engineers on Go best practices,
-              concurrency, Clean Architecture, and performance optimization. I work remotely with
-              international teams and am open to relocation.
-            </p>
+        <div class="row g-0 align-items-center">
+
+          <div class="col-lg-8 hero-content" data-aos="fade-right" data-aos-delay="100">
+            <div class="content-wrapper">
+              <p class="hero-eyebrow">Software Engineer (L4)</p>
+              <h1 class="hero-title">Muhammad Haseeb - <span class="typed" data-typed-items="Golang Backend, .NET Backend, SDKs &amp; Codegen"></span></h1>
+              <p class="lead">Golang &amp; .NET backend engineer building cloud-native platforms and multi-language SDKs</p>
+              <p class="hero-summary">Senior Software Engineer with <span data-years-since="2020-08">6</span> years of experience in backend and cloud-native development, leading production system revamps using microservices, RESTful APIs, and Clean Architecture. Language owner for APIMatic's Go and Python SDK generators. Skilled in scalable API design, Go modules, CI/CD automation, and leveraging AI tools like GitHub Copilot and Claude Code to accelerate development and design for international, remote-first teams.</p>
+
+              <div class="hero-stats" data-aos="fade-up" data-aos-delay="200">
+                <div class="stat-item">
+                  <div class="stat-value-row">
+                    <span class="purecounter" data-purecounter-start="0" data-purecounter-end="6" data-purecounter-duration="2" data-years-since="2020-08">6</span><span class="stat-plus">+</span>
+                  </div>
+                  <span class="stat-label">Years of experience</span>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-value-row">
+                    <span class="purecounter" data-purecounter-start="0" data-purecounter-end="4" data-purecounter-duration="2" data-years-since="2022-06">4</span><span class="stat-plus">+</span>
+                  </div>
+                  <span class="stat-label">Years at APIMatic</span>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-value-row">
+                    <span class="stat-static">3.37</span>
+                  </div>
+                  <span class="stat-label">BSCS CGPA</span>
+                </div>
+              </div>
+
+              <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+                <a href="#resume" class="btn btn-primary"><i class="bi bi-briefcase me-2"></i>View Experience</a>
+                <a href="#cv" class="btn btn-outline"><i class="bi bi-download me-2"></i>Download CV</a>
+                <a href="#contact" class="btn btn-outline"><i class="bi bi-chat-dots me-2"></i>Get in Touch</a>
+              </div>
+
+              <div class="social-links" data-aos="fade-up" data-aos-delay="400">
+                <a href="https://github.com/haseeb-mhr" target="_blank" rel="noopener"><i class="bi bi-github"></i></a>
+                <a href="https://www.linkedin.com/in/haseeb-mhr" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a>
+                <a href="https://www.facebook.com/muhammadhaseebisb" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a>
+              </div>
+            </div>
           </div>
-          <div class="col-lg-5">
-            <div class="row g-3">
-              <div class="col-12">
-                <div class="card h-100">
-                  <div class="card-body">
-                    <h3 class="h6 fw-bold"><i class="bi bi-hexagon-fill me-2 text-primary"></i>Golang focus</h3>
-                    <p class="mb-0 small">
-                      Golang backend and cloud-native development: production system revamps using
-                      microservices, RESTful APIs, and Clean Architecture, with scalable API design,
-                      Go modules, monorepo management, and CI/CD automation.
-                    </p>
+
+          <div class="col-lg-4 hero-image" data-aos="fade-left" data-aos-delay="200">
+            <div class="image-container">
+              <div class="hero-monogram">MH</div>
+              <div class="image-overlay"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-start">
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="about-content">
+              <div class="intro">
+                <h2>Software Engineer (L4)</h2>
+                <p style="text-align: justify;">I design and modernize backend platforms with Clean Architecture, microservices, and cloud automation. At APIMatic I lead the modernization and refactoring of core backend systems - Golang microservices on one side, a .NET 10 / ASP.NET Core product revamp on the other - delivering high-performance REST APIs, reusable SDK libraries, and event-driven workflows that enterprise clients depend on. I own the Go and Python SDK generators, and ship cross-language features - webhooks and callbacks, pagination, multiple authentication - into the code generator that produces SDKs in Go, Python, Java, and C#.</p>
+                <p style="text-align: justify;">Alongside the platform work I build MCP servers in TypeScript, streamline CI/CD pipelines with GitHub Actions, author RFCs for new SDK capabilities, and mentor engineers on Go best practices, concurrency, Clean Architecture, and performance optimization. I work remotely with international teams and am open to relocation.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="about-content">
+              <div class="intro intro-heading-only">
+                <h2>Accomplishments</h2>
+              </div>
+
+              <div class="journey-timeline">
+                <div class="timeline-item">
+                  <div class="year"><i class="bi bi-hexagon-fill"></i></div>
+                  <div class="description">Modernized and refactored core backend systems using <strong>Golang microservices</strong>, delivering high-performance <strong>APIs and SDKs</strong> with scalable, maintainable architecture.</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year"><i class="bi bi-box-seam"></i></div>
+                  <div class="description">Successfully <strong>delivered and deployed SDKs for high-profile enterprise clients</strong> using .NET and Golang, ensuring reliability, version consistency, and developer-friendly integration.</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year"><i class="bi bi-cloud-check"></i></div>
+                  <div class="description">Designed and implemented <strong>infrastructure and API automation across Azure and AWS</strong>, improving deployment reliability and supporting scalable, cross-cloud environments.</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year"><i class="bi bi-cpu"></i></div>
+                  <div class="description">Implemented <strong>MCP servers</strong> and leveraged <strong>AI tools</strong> like GitHub Copilot and Claude Code for rapid development, design research, and large-scale project prototyping.</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year"><i class="bi bi-arrow-repeat"></i></div>
+                  <div class="description">Streamlined <strong>CI/CD pipelines</strong>, automated testing, and reusable Go modules, improving <strong>deployment reliability, code quality, and team productivity</strong>.</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year"><i class="bi bi-person-badge"></i></div>
+                  <div class="description"><strong>Language owner for Go and Python</strong> in APIMatic's code generator - shipped webhooks &amp; callbacks, pagination, and multiple-authentication support across <strong>Go, Python, Java, and C#</strong> SDKs.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Focus areas: full width, so the paragraphs are not squeezed into a
+             half-column three abreast. -->
+        <div class="row mt-4">
+          <div class="col-12">
+            <div class="about-content">
+              <div class="skills-grid">
+                <div class="skill-item" data-aos="zoom-in" data-aos-delay="200">
+                  <div class="skill-icon"><i class="bi bi-hexagon-fill"></i></div>
+                  <h4>Golang focus</h4>
+                  <p>Golang backend and cloud-native development: production system revamps using microservices, RESTful APIs, and Clean Architecture, with scalable API design, Go modules, monorepo management, and CI/CD automation.</p>
+                </div>
+                <div class="skill-item" data-aos="zoom-in" data-aos-delay="300">
+                  <div class="skill-icon"><i class="bi bi-code-slash"></i></div>
+                  <h4>.NET focus</h4>
+                  <p>Currently leading the revamp of a production system to .NET 10 using ASP.NET Core, Azure Functions, and Clean Architecture, with a strong background in scalable API design, SQL Server, and CI/CD automation.</p>
+                </div>
+                <div class="skill-item" data-aos="zoom-in" data-aos-delay="400">
+                  <div class="skill-icon"><i class="bi bi-box-seam"></i></div>
+                  <h4>SDK &amp; codegen focus</h4>
+                  <p>Language owner for Go and Python in APIMatic's code generator, designing SDK surfaces and shipping features across Go, Python, Java, and C# from a single OpenAPI-driven pipeline.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Skills</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="skills-grid">
+              <div class="row g-4">
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="200">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-hexagon-fill"></i>
+                      <h3>Programming - Go</h3>
+                    </div>
+                    <div class="badge-list">
+                      <span class="skill-badge">Golang</span>
+                      <span class="skill-badge">Go Modules</span>
+                      <span class="skill-badge">Goroutines</span>
+                      <span class="skill-badge">Channels</span>
+                      <span class="skill-badge">JSON Marshaling / Unmarshaling</span>
+                      <span class="skill-badge">HTTP RoundTripper</span>
+                      <span class="skill-badge">Closures &amp; Interceptors</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="300">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-code-slash"></i>
+                      <h3>Programming - .NET</h3>
+                    </div>
+                    <div class="badge-list">
+                      <span class="skill-badge">C#</span>
+                      <span class="skill-badge">ASP.NET Core (.NET 6-10)</span>
+                      <span class="skill-badge">.NET Core</span>
+                      <span class="skill-badge">Web APIs</span>
+                      <span class="skill-badge">Azure Functions</span>
+                      <span class="skill-badge">Entity Framework (Code First)</span>
+                      <span class="skill-badge">WPF</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="400">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-braces"></i>
+                      <h3>Other Languages</h3>
+                    </div>
+                    <div class="badge-list">
+                      <span class="skill-badge">Python</span>
+                      <span class="skill-badge">TypeScript</span>
+                      <span class="skill-badge">Node.js</span>
+                      <span class="skill-badge">JavaScript</span>
+                      <span class="skill-badge">Java</span>
+                      <span class="skill-badge">Angular 9</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="200">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-box-seam"></i>
+                      <h3>SDK &amp; Code Generation</h3>
+                    </div>
+                    <div class="badge-list">
+                      <span class="skill-badge">Multi-language SDK generation</span>
+                      <span class="skill-badge">Webhooks &amp; Callbacks</span>
+                      <span class="skill-badge">Pagination</span>
+                      <span class="skill-badge">Multiple Authentication</span>
+                      <span class="skill-badge">Optional / Nullable Modelling</span>
+                      <span class="skill-badge">SDK Linting</span>
+                      <span class="skill-badge">Versioning &amp; Releases</span>
+                      <span class="skill-badge">Go Monorepo Management</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="300">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-diagram-3"></i>
+                      <h3>Architecture &amp; Backend</h3>
+                    </div>
+                    <div class="badge-list">
+                      <span class="skill-badge">Clean Architecture</span>
+                      <span class="skill-badge">Microservices</span>
+                      <span class="skill-badge">RESTful APIs</span>
+                      <span class="skill-badge">OpenAPI / Swagger</span>
+                      <span class="skill-badge">Event-Driven Workflows</span>
+                      <span class="skill-badge">Message Queues / Async Workflows</span>
+                      <span class="skill-badge">MCP Servers</span>
+                      <span class="skill-badge">SOLID &amp; OOP</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="400">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-cloud"></i>
+                      <h3>Cloud &amp; DevOps</h3>
+                    </div>
+                    <div class="badge-list">
+                      <span class="skill-badge">Azure</span>
+                      <span class="skill-badge">AWS</span>
+                      <span class="skill-badge">GitHub Actions (CI/CD)</span>
+                      <span class="skill-badge">Azure Functions</span>
+                      <span class="skill-badge">Azure Queues</span>
+                      <span class="skill-badge">CloudFormation Template</span>
+                      <span class="skill-badge">Docker</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="200">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-database"></i>
+                      <h3>Databases</h3>
+                    </div>
+                    <div class="badge-list">
+                      <span class="skill-badge">MS SQL Server</span>
+                      <span class="skill-badge">MySQL</span>
+                      <span class="skill-badge">SQLite</span>
+                      <span class="skill-badge">MongoDB</span>
+                      <span class="skill-badge">Azure Cosmos DB</span>
+                      <span class="skill-badge">AWS DynamoDB</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="300">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-plug"></i>
+                      <h3>APIs</h3>
+                    </div>
+                    <div class="badge-list">
+                      <span class="skill-badge">REST API</span>
+                      <span class="skill-badge">Swagger / OpenAPI</span>
+                      <span class="skill-badge">GCP Maps API</span>
+                      <span class="skill-badge">GCP Text-to-Speech API</span>
+                      <span class="skill-badge">Firebase</span>
+                      <span class="skill-badge">Entity Framework</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="400">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-tools"></i>
+                      <h3>Tools &amp; Frameworks</h3>
+                    </div>
+                    <div class="badge-list">
+                      <span class="skill-badge">GoLand</span>
+                      <span class="skill-badge">VS Code</span>
+                      <span class="skill-badge">Claude Code</span>
+                      <span class="skill-badge">Cursor</span>
+                      <span class="skill-badge">GitHub Copilot</span>
+                      <span class="skill-badge">Selenium</span>
+                      <span class="skill-badge">Firebase</span>
+                      <span class="skill-badge">Natural Language Processing</span>
+                    </div>
                   </div>
                 </div>
               </div>
-              <div class="col-12">
-                <div class="card h-100">
-                  <div class="card-body">
-                    <h3 class="h6 fw-bold"><i class="bi bi-hexagon-fill me-2 text-primary"></i>.NET focus</h3>
-                    <p class="mb-0 small">
-                      Currently leading the revamp of a production system to .NET 10 using ASP.NET Core,
-                      Azure Functions, and Clean Architecture, with a strong background in scalable API
-                      design, SQL Server, and CI/CD automation.
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-12">
-                <div class="card h-100">
-                  <div class="card-body">
-                    <h3 class="h6 fw-bold"><i class="bi bi-hexagon-fill me-2 text-primary"></i>SDK &amp; codegen focus</h3>
-                    <p class="mb-0 small">
-                      Language owner for Go and Python in APIMatic's code generator, designing SDK
-                      surfaces and shipping features across Go, Python, Java, and C# from a single
-                      OpenAPI-driven pipeline.
-                    </p>
-                  </div>
-                </div>
-              </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- ======= Accomplishments ======= -->
-    <section id="accomplishments" class="py-5 bg-body-tertiary border-top border-bottom">
-      <div class="container">
-        <h2 class="section-title">Accomplishments</h2>
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <div class="accomplishment">
-              Modernized and refactored core backend systems using <strong>Golang microservices</strong>,
-              delivering high-performance <strong>APIs and SDKs</strong> with scalable, maintainable architecture.
-            </div>
+    </section><!-- /Skills Section -->
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Resume</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="experience-section" data-aos="fade-up" data-aos-delay="200">
+          <div class="section-header">
+            <h2><i class="bi bi-briefcase"></i> Work Experience</h2>
           </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="accomplishment">
-              Successfully <strong>delivered and deployed SDKs for high-profile enterprise clients</strong> using
-              .NET and Golang, ensuring reliability, version consistency, and developer-friendly integration.
+          <div class="experience-cards">
+            <div class="experience-card" data-aos="zoom-in" data-aos-delay="300">
+              <div class="card-header">
+                <div class="role-info">
+                  <h3>Software Engineer (L4)</h3>
+                  <h4>APIMatic.io</h4>
+                </div>
+                <span class="duration">Islamabad, Pakistan &middot; Since June 2022 (<span data-years-since="2022-06" data-format="years-plus">4 years+</span>)</span>
+              </div>
+              <div class="card-body">
+                <p class="role-note">Language owner for the <strong>Go</strong> and <strong>Python</strong> SDK generators.</p>
+                <ul class="achievements">
+                  <li>Led modernization and refactoring of core backend systems into <strong>Golang microservices</strong>, improving scalability, performance, and maintainability - and drove the parallel revamp of APIMatic's core product to <strong>C# / ASP.NET Core (.NET 10)</strong>.</li>
+                  <li>Owned the <strong>Go SDK revamp</strong> end to end - code generator rewrite, SDK design, and feature implementation - taking on Go from scratch and growing into <strong>language owner for Go and Python</strong>.</li>
+                  <li>Shipped cross-language features into the code generator: <strong>webhooks and callbacks</strong> (Go, Java, C#), <strong>pagination</strong> (C#, Python, Go), optional/nullable modelling, <strong>multiple authentication</strong> schemes, and file upload.</li>
+                  <li>Designed and delivered high-performance <strong>RESTful APIs</strong> and reusable, versioned <strong>Go SDK modules</strong>, using OpenAPI/Swagger for seamless enterprise integration and implementing advanced features like closures, interceptors, custom JSON marshaling, and <strong>HTTP RoundTripper</strong>.</li>
+                  <li>Automated <strong>SDK generation pipelines</strong> with .NET Core, Golang, and OpenAPI/Swagger, managing a <strong>Go monorepo</strong>, versioning, and production releases.</li>
+                  <li>Developed concurrent, <strong>event-driven workflows</strong> using goroutines, channels, and message queues, improving throughput and asynchronous processing efficiency.</li>
+                  <li>Implemented <strong>MCP servers in TypeScript</strong>, letting SDK consumers retrieve targeted content efficiently.</li>
+                  <li>Architected <strong>Clean Architecture-based automation and testing pipelines</strong> on Azure Functions and Azure Queues, and raised <strong>unit and integration test coverage</strong> to cut regressions.</li>
+                  <li>Streamlined <strong>CI/CD pipelines with GitHub Actions</strong>, implementing secure secrets management, automated testing, and containerized deployments - reducing deployment time by <strong>30%</strong>.</li>
+                  <li>Authored <strong>RFCs</strong> and drove architecture and design sessions defining scalable, maintainable interfaces for new OpenAPI features and the SDK release strategy.</li>
+                  <li>Produced SDK <strong>documentation, code samples, and contributing guides</strong>, collaborating across Docs, Product, and QA to drive SDK adoption.</li>
+                  <li>Led a <strong>small team (3-4 engineers)</strong> to deliver a complete project on schedule, onboarded new engineers onto the code-generation platform, and mentored the team on <strong>Go best practices, concurrency, Clean Architecture</strong>, and performance optimization.</li>
+                  <li>Leveraged <strong>AI tooling</strong> - GitHub Copilot, Claude Code, and AI agents - for rapid development, design research, and large-scale prototyping.</li>
+                </ul>
+              </div>
             </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="accomplishment">
-              Designed and implemented <strong>infrastructure and API automation across Azure and AWS</strong>,
-              improving deployment reliability and supporting scalable, cross-cloud environments.
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="accomplishment">
-              Implemented <strong>MCP servers</strong> and leveraged <strong>AI tools</strong> like GitHub Copilot
-              and Claude Code for rapid development, design research, and large-scale project prototyping.
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="accomplishment">
-              Streamlined <strong>CI/CD pipelines</strong>, automated testing, and reusable Go modules, improving
-              <strong>deployment reliability, code quality, and team productivity</strong>.
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="accomplishment">
-              <strong>Language owner for Go and Python</strong> in APIMatic's code generator - shipped webhooks
-              &amp; callbacks, pagination, and multiple-authentication support across <strong>Go, Python, Java,
-              and C#</strong> SDKs.
+            <div class="experience-card" data-aos="zoom-in" data-aos-delay="400">
+              <div class="card-header">
+                <div class="role-info">
+                  <h3>Software Engineer SD1</h3>
+                  <h4>Alachisoft (Diyatech)</h4>
+                </div>
+                <span class="duration">Islamabad, Pakistan &middot; August 2020 - August 2022 (2 years)</span>
+              </div>
+              <div class="card-body">
+                <ul class="achievements">
+                  <li>Built and maintained <strong>.NET Core MVC</strong> applications integrated with <strong>Angular 9</strong>, improving front-end responsiveness and code maintainability.</li>
+                  <li>Managed infrastructure deployment via <strong>AWS CloudFormation</strong> templates and <strong>Azure</strong> resources.</li>
+                  <li>Designed a <strong>database interface</strong> for distributed caching systems, implementing seamless integrations with MongoDB, CosmosDB, and MySQL to support efficient and scalable data operations.</li>
+                  <li>Integrated <strong>RESTful APIs</strong> with MongoDB and CosmosDB, enabling efficient data operations.</li>
+                  <li>Applied <strong>SOLID</strong> principles and <strong>OOP</strong> to develop scalable and testable modules.</li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- ======= Skills ======= -->
-    <section id="skills" class="py-5">
-      <div class="container">
-        <h2 class="section-title">Skills</h2>
-        <div class="row g-3">
-
-          <div class="col-md-6 col-lg-4">
-            <div class="card h-100 skill-card">
-              <div class="card-body">
-                <h3 class="card-title"><i class="bi bi-code-slash me-2 text-primary"></i>Programming - Go</h3>
-                <div>
-                  <span class="chip chip-accent">Golang</span>
-                  <span class="chip">Go Modules</span>
-                  <span class="chip">Goroutines</span>
-                  <span class="chip">Channels</span>
-                  <span class="chip">JSON Marshaling / Unmarshaling</span>
-                  <span class="chip">HTTP RoundTripper</span>
-                  <span class="chip">Closures &amp; Interceptors</span>
+        <div class="experience-section mt-5" data-aos="fade-up" data-aos-delay="200">
+          <div class="section-header">
+            <h2><i class="bi bi-person-workspace"></i> Early Experience / Internships</h2>
+          </div>
+          <div class="experience-cards">
+            <div class="experience-card" data-aos="zoom-in" data-aos-delay="300">
+              <div class="card-header">
+                <div class="role-info">
+                  <h3>Junior Software Engineer</h3>
+                  <h4>Elixir Technologies</h4>
                 </div>
+                <span class="duration">Islamabad, Pakistan &middot; May 2018 - August 2018 (3 months)</span>
               </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="card h-100 skill-card">
               <div class="card-body">
-                <h3 class="card-title"><i class="bi bi-code-slash me-2 text-primary"></i>Programming - .NET</h3>
-                <div>
-                  <span class="chip chip-accent">C#</span>
-                  <span class="chip">ASP.NET Core (.NET 6-10)</span>
-                  <span class="chip">.NET Core</span>
-                  <span class="chip">Web APIs</span>
-                  <span class="chip">Azure Functions</span>
-                  <span class="chip">Entity Framework (Code First)</span>
-                  <span class="chip">WPF</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="card h-100 skill-card">
-              <div class="card-body">
-                <h3 class="card-title"><i class="bi bi-braces me-2 text-primary"></i>Other Languages</h3>
-                <div>
-                  <span class="chip chip-accent">Python</span>
-                  <span class="chip">TypeScript</span>
-                  <span class="chip">Node.js</span>
-                  <span class="chip">JavaScript</span>
-                  <span class="chip">Java</span>
-                  <span class="chip">Angular 9</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="card h-100 skill-card">
-              <div class="card-body">
-                <h3 class="card-title"><i class="bi bi-box-seam me-2 text-primary"></i>SDK &amp; Code Generation</h3>
-                <div>
-                  <span class="chip chip-accent">Multi-language SDK generation</span>
-                  <span class="chip">Webhooks &amp; Callbacks</span>
-                  <span class="chip">Pagination</span>
-                  <span class="chip">Multiple Authentication</span>
-                  <span class="chip">Optional / Nullable Modelling</span>
-                  <span class="chip">SDK Linting</span>
-                  <span class="chip">Versioning &amp; Releases</span>
-                  <span class="chip">Go Monorepo Management</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="card h-100 skill-card">
-              <div class="card-body">
-                <h3 class="card-title"><i class="bi bi-diagram-3 me-2 text-primary"></i>Architecture &amp; Backend</h3>
-                <div>
-                  <span class="chip chip-accent">Clean Architecture</span>
-                  <span class="chip">Microservices</span>
-                  <span class="chip">RESTful APIs</span>
-                  <span class="chip">OpenAPI / Swagger</span>
-                  <span class="chip">Event-Driven Workflows</span>
-                  <span class="chip">Message Queues / Async Workflows</span>
-                  <span class="chip">MCP Servers</span>
-                  <span class="chip">SOLID &amp; OOP</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="card h-100 skill-card">
-              <div class="card-body">
-                <h3 class="card-title"><i class="bi bi-cloud me-2 text-primary"></i>Cloud &amp; DevOps</h3>
-                <div>
-                  <span class="chip chip-accent">Azure</span>
-                  <span class="chip chip-accent">AWS</span>
-                  <span class="chip">GitHub Actions (CI/CD)</span>
-                  <span class="chip">Azure Functions</span>
-                  <span class="chip">Azure Queues</span>
-                  <span class="chip">CloudFormation Template</span>
-                  <span class="chip">Docker</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="card h-100 skill-card">
-              <div class="card-body">
-                <h3 class="card-title"><i class="bi bi-database me-2 text-primary"></i>Databases</h3>
-                <div>
-                  <span class="chip chip-accent">MS SQL Server</span>
-                  <span class="chip">MySQL</span>
-                  <span class="chip">SQLite</span>
-                  <span class="chip">MongoDB</span>
-                  <span class="chip">Azure Cosmos DB</span>
-                  <span class="chip">AWS DynamoDB</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="card h-100 skill-card">
-              <div class="card-body">
-                <h3 class="card-title"><i class="bi bi-plug me-2 text-primary"></i>APIs</h3>
-                <div>
-                  <span class="chip">REST API</span>
-                  <span class="chip">Swagger / OpenAPI</span>
-                  <span class="chip">GCP Maps API</span>
-                  <span class="chip">GCP Text-to-Speech API</span>
-                  <span class="chip">Firebase</span>
-                  <span class="chip">Entity Framework</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="card h-100 skill-card">
-              <div class="card-body">
-                <h3 class="card-title"><i class="bi bi-tools me-2 text-primary"></i>Tools &amp; Frameworks</h3>
-                <div>
-                  <span class="chip">GoLand</span>
-                  <span class="chip">VS Code</span>
-                  <span class="chip">Claude Code</span>
-                  <span class="chip">Cursor</span>
-                  <span class="chip">GitHub Copilot</span>
-                  <span class="chip">Selenium</span>
-                  <span class="chip">Firebase</span>
-                  <span class="chip">Natural Language Processing</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ======= Work Experience ======= -->
-    <section id="experience" class="py-5 bg-body-tertiary border-top border-bottom">
-      <div class="container">
-        <h2 class="section-title">Work Experience</h2>
-        <div class="timeline">
-
-          <div class="timeline-item">
-            <h3 class="timeline-role">Software Engineer (L4)</h3>
-            <div class="timeline-company">APIMatic.io</div>
-            <p class="timeline-meta">Islamabad, Pakistan &middot; Since June 2022 (<span data-years-since="2022-06" data-format="years-plus">4 years+</span>)</p>
-            <p class="timeline-note">Language owner for the <strong>Go</strong> and <strong>Python</strong> SDK generators.</p>
-            <ul>
-              <li>Led modernization and refactoring of core backend systems into <strong>Golang microservices</strong>, improving scalability, performance, and maintainability - and drove the parallel revamp of APIMatic's core product to <strong>C# / ASP.NET Core (.NET 10)</strong>.</li>
-              <li>Owned the <strong>Go SDK revamp</strong> end to end - code generator rewrite, SDK design, and feature implementation - taking on Go from scratch and growing into <strong>language owner for Go and Python</strong>.</li>
-              <li>Shipped cross-language features into the code generator: <strong>webhooks and callbacks</strong> (Go, Java, C#), <strong>pagination</strong> (C#, Python, Go), optional/nullable modelling, <strong>multiple authentication</strong> schemes, and file upload.</li>
-              <li>Designed and delivered high-performance <strong>RESTful APIs</strong> and reusable, versioned <strong>Go SDK modules</strong>, using OpenAPI/Swagger for seamless enterprise integration and implementing advanced features like closures, interceptors, custom JSON marshaling, and <strong>HTTP RoundTripper</strong>.</li>
-              <li>Automated <strong>SDK generation pipelines</strong> with .NET Core, Golang, and OpenAPI/Swagger, managing a <strong>Go monorepo</strong>, versioning, and production releases.</li>
-              <li>Developed concurrent, <strong>event-driven workflows</strong> using goroutines, channels, and message queues, improving throughput and asynchronous processing efficiency.</li>
-              <li>Implemented <strong>MCP servers in TypeScript</strong>, letting SDK consumers retrieve targeted content efficiently.</li>
-              <li>Architected <strong>Clean Architecture-based automation and testing pipelines</strong> on Azure Functions and Azure Queues, and raised <strong>unit and integration test coverage</strong> to cut regressions.</li>
-              <li>Streamlined <strong>CI/CD pipelines with GitHub Actions</strong>, implementing secure secrets management, automated testing, and containerized deployments - reducing deployment time by <strong>30%</strong>.</li>
-              <li>Authored <strong>RFCs</strong> and drove architecture and design sessions defining scalable, maintainable interfaces for new OpenAPI features and the SDK release strategy.</li>
-              <li>Produced SDK <strong>documentation, code samples, and contributing guides</strong>, collaborating across Docs, Product, and QA to drive SDK adoption.</li>
-              <li>Led a <strong>small team (3-4 engineers)</strong> to deliver a complete project on schedule, onboarded new engineers onto the code-generation platform, and mentored the team on <strong>Go best practices, concurrency, Clean Architecture</strong>, and performance optimization.</li>
-              <li>Leveraged <strong>AI tooling</strong> - GitHub Copilot, Claude Code, and AI agents - for rapid development, design research, and large-scale prototyping.</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <h3 class="timeline-role">Software Engineer SD1</h3>
-            <div class="timeline-company">Alachisoft (Diyatech)</div>
-            <p class="timeline-meta">Islamabad, Pakistan &middot; August 2020 - August 2022 (2 years)</p>
-            <ul>
-              <li>Built and maintained <strong>.NET Core MVC</strong> applications integrated with <strong>Angular 9</strong>, improving front-end responsiveness and code maintainability.</li>
-              <li>Managed infrastructure deployment via <strong>AWS CloudFormation</strong> templates and <strong>Azure</strong> resources.</li>
-              <li>Designed a <strong>database interface</strong> for distributed caching systems, implementing seamless integrations with MongoDB, CosmosDB, and MySQL to support efficient and scalable data operations.</li>
-              <li>Integrated <strong>RESTful APIs</strong> with MongoDB and CosmosDB, enabling efficient data operations.</li>
-              <li>Applied <strong>SOLID</strong> principles and <strong>OOP</strong> to develop scalable and testable modules.</li>
-            </ul>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ======= Early Experience / Internships ======= -->
-    <section id="early-experience" class="py-5">
-      <div class="container">
-        <h2 class="section-title">Early Experience / Internships</h2>
-        <div class="row g-4">
-
-          <div class="col-lg-6">
-            <div class="card h-100">
-              <div class="card-body">
-                <h3 class="timeline-role h5">Junior Software Engineer</h3>
-                <div class="timeline-company">Elixir Technologies</div>
-                <p class="timeline-meta">Islamabad, Pakistan &middot; May 2018 - August 2018 (3 months)</p>
-                <ul class="mb-0">
+                <ul class="achievements">
                   <li>Developed a user <strong>authentication module</strong> to authenticate Liferay users within the Android app securely.</li>
                   <li>Integrated <strong>Android</strong> applications with the <strong>Liferay Portal</strong>, ensuring seamless communication and functionality.</li>
                   <li>Collaborated with the <strong>DPX-II</strong> team in a Liferay environment, utilizing Java and JavaScript for JSON data exchange.</li>
@@ -466,42 +501,103 @@
                 </ul>
               </div>
             </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="card h-100">
+            <div class="experience-card" data-aos="zoom-in" data-aos-delay="400">
+              <div class="card-header">
+                <div class="role-info">
+                  <h3>Volunteer Engineer</h3>
+                  <h4>6-Di eLogic Solutions (NIC)</h4>
+                </div>
+                <span class="duration">Islamabad, Pakistan &middot; May 2018 - August 2018 (3 months)</span>
+              </div>
               <div class="card-body">
-                <h3 class="timeline-role h5">Volunteer Engineer</h3>
-                <div class="timeline-company">6-Di eLogic Solutions (NIC)</div>
-                <p class="timeline-meta">Islamabad, Pakistan &middot; May 2018 - August 2018 (3 months)</p>
-                <ul class="mb-0">
+                <ul class="achievements">
                   <li>Developed <strong>WPF forms</strong> and created a structured database on an <strong>SQL Server</strong> to support application functionality.</li>
                   <li>Utilized <strong>C# assemblies</strong> to dynamically generate SQL databases and queries, optimizing data management processes.</li>
                 </ul>
               </div>
             </div>
           </div>
+        </div>
+
+        <div class="row align-items-start mt-5">
+
+          <div class="col-lg-8" data-aos="fade-right" data-aos-delay="200">
+            <div class="education-section">
+              <div class="section-header">
+                <h2><i class="bi bi-mortarboard"></i> Education</h2>
+              </div>
+
+              <div class="education-timeline">
+                <div class="timeline-track"></div>
+                <div class="education-item" data-aos="fade-up" data-aos-delay="300">
+                  <div class="timeline-marker"></div>
+                  <div class="education-content">
+                    <div class="degree-header">
+                      <h3>BSCS (Bachelors of Computer Science)</h3>
+                      <span class="year">September 2016 - August 2020</span>
+                    </div>
+                    <h4 class="institution">Air University (Main Campus)</h4>
+                    <p>Islamabad, Pakistan &middot; CGPA: <strong>3.37</strong></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-left" data-aos-delay="200">
+            <div class="about-content">
+              <div class="section-header">
+                <h2><i class="bi bi-translate"></i> Languages</h2>
+              </div>
+
+              <div class="journey-timeline">
+                <div class="timeline-item">
+                  <div class="year">Punjabi</div>
+                  <div class="description">Native</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year">Urdu</div>
+                  <div class="description">Native</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year">English</div>
+                  <div class="description">Intermediate</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year">Chinese</div>
+                  <div class="description">Beginner</div>
+                </div>
+              </div>
+            </div>
+          </div>
 
         </div>
+
       </div>
-    </section>
 
-    <!-- ======= Projects ======= -->
-    <section id="projects" class="py-5 bg-body-tertiary border-top border-bottom">
-      <div class="container">
-        <h2 class="section-title">Projects</h2>
-        <p class="section-lead">Paid, final year, and semester projects delivered between 2017 and 2021.</p>
-        <div class="row g-4">
+    </section><!-- /Resume Section -->
 
-          <div class="col-lg-6">
-            <div class="card h-100 project-card">
-              <div class="card-body">
-                <div class="d-flex justify-content-between align-items-start gap-2 mb-1">
-                  <span class="project-kind text-primary">Paid Project</span>
-                  <span class="text-body-secondary small">March 2019</span>
+    <!-- Projects Section -->
+    <section id="projects" class="resume section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Projects</h2>
+        <p>Paid, final year, and semester projects delivered between 2017 and 2021.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="experience-section">
+          <div class="experience-cards">
+            <div class="experience-card" data-aos="zoom-in" data-aos-delay="300">
+              <div class="card-header">
+                <div class="role-info">
+                  <h3>Coke Store Ledger &amp; Inventory Management System</h3>
+                  <h4>Paid Project</h4>
                 </div>
-                <h3 class="h5 fw-bold mb-3">Coke Store Ledger &amp; Inventory Management System</h3>
-                <ul>
+                <span class="duration">March 2019</span>
+              </div>
+              <div class="card-body">
+                <ul class="achievements">
                   <li>Developed a <strong>WPF application</strong> using the .NET MVC architecture for efficient ledger and inventory management.</li>
                   <li>Utilized <strong>SQL Server</strong> to manage the database, storing detailed records of products and account information.</li>
                   <li>Implemented features to track stock transactions, including accounts for all bought and sold inventory.</li>
@@ -509,17 +605,16 @@
                 </ul>
               </div>
             </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="card h-100 project-card">
-              <div class="card-body">
-                <div class="d-flex justify-content-between align-items-start gap-2 mb-1">
-                  <span class="project-kind text-primary">Paid Project</span>
-                  <span class="text-body-secondary small">May 2021</span>
+            <div class="experience-card" data-aos="zoom-in" data-aos-delay="400">
+              <div class="card-header">
+                <div class="role-info">
+                  <h3>ICT Crime Management System</h3>
+                  <h4>Paid Project</h4>
                 </div>
-                <h3 class="h5 fw-bold mb-3">ICT Crime Management System</h3>
-                <ul>
+                <span class="duration">May 2021</span>
+              </div>
+              <div class="card-body">
+                <ul class="achievements">
                   <li>Developed the front end using <strong>Angular 9</strong>, featuring component-based architecture with reusable service models and common components.</li>
                   <li>Developed <strong>RESTful APIs</strong> using ASP.NET Core to follow the MVC pattern, enabling seamless communication between frontend and backend systems.</li>
                   <li>Managed the database using <strong>Entity Framework</strong> with a Code First approach for efficient data handling and migrations.</li>
@@ -528,17 +623,16 @@
                 </ul>
               </div>
             </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="card h-100 project-card">
-              <div class="card-body">
-                <div class="d-flex justify-content-between align-items-start gap-2 mb-1">
-                  <span class="project-kind text-primary">Final Year Project</span>
-                  <span class="text-body-secondary small">February 2019 - July 2020</span>
+            <div class="experience-card" data-aos="zoom-in" data-aos-delay="500">
+              <div class="card-header">
+                <div class="role-info">
+                  <h3>Speech Synthesis in NLP using Generic Language</h3>
+                  <h4>Final Year Project</h4>
                 </div>
-                <h3 class="h5 fw-bold mb-3">Speech Synthesis in NLP using Generic Language</h3>
-                <ul>
+                <span class="duration">February 2019 - July 2020</span>
+              </div>
+              <div class="card-body">
+                <ul class="achievements">
                   <li>Leveraged <strong>Firebase</strong> and Cloud Storage for secure data management, reducing storage management by <strong>80%</strong>.</li>
                   <li>Implemented <strong>machine learning</strong> techniques for data preprocessing, improving speech recognition accuracy by <strong>62%</strong>.</li>
                   <li>Leveraged the <strong>Apache OpenNLP</strong> library for natural language processing tasks.</li>
@@ -548,51 +642,48 @@
                 </ul>
               </div>
             </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="card h-100 project-card">
-              <div class="card-body">
-                <div class="d-flex justify-content-between align-items-start gap-2 mb-1">
-                  <span class="project-kind text-primary">Paid Project</span>
-                  <span class="text-body-secondary small">September 2021</span>
+            <div class="experience-card" data-aos="zoom-in" data-aos-delay="600">
+              <div class="card-header">
+                <div class="role-info">
+                  <h3>Web Scraping to Find Relevant Job Listings</h3>
+                  <h4>Paid Project</h4>
                 </div>
-                <h3 class="h5 fw-bold mb-3">Web Scraping to Find Relevant Job Listings</h3>
-                <ul>
+                <span class="duration">September 2021</span>
+              </div>
+              <div class="card-body">
+                <ul class="achievements">
                   <li>Built a simple front-end using <strong>Angular 9</strong> for user interaction and display of job listings.</li>
                   <li>Built a backend system using <strong>TypeScript and Selenium</strong> to automate job listing extraction, reducing manual effort by <strong>75%</strong>.</li>
                   <li>Integrated an <strong>SMTP mailing server</strong> to automate sending job application emails directly to potential employers.</li>
                 </ul>
               </div>
             </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="card h-100 project-card">
-              <div class="card-body">
-                <div class="d-flex justify-content-between align-items-start gap-2 mb-1">
-                  <span class="project-kind text-primary">Semester Project</span>
-                  <span class="text-body-secondary small">May 2018</span>
+            <div class="experience-card" data-aos="zoom-in" data-aos-delay="700">
+              <div class="card-header">
+                <div class="role-info">
+                  <h3>Barber Shop Management System</h3>
+                  <h4>Semester Project</h4>
                 </div>
-                <h3 class="h5 fw-bold mb-3">Barber Shop Management System</h3>
-                <ul>
+                <span class="duration">May 2018</span>
+              </div>
+              <div class="card-body">
+                <ul class="achievements">
                   <li>Developed a full-stack application using the <strong>MEAN stack</strong> (MongoDB, Express, Angular, Node.js) to manage customer packages and services.</li>
                   <li>Implemented a system to offer Groom Packages and exclusive discount packages for premier customers.</li>
                   <li>Integrated <strong>Google Maps API</strong> to provide real-time updates on the shop's location for enhanced customer convenience.</li>
                 </ul>
               </div>
             </div>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="card h-100 project-card">
-              <div class="card-body">
-                <div class="d-flex justify-content-between align-items-start gap-2 mb-1">
-                  <span class="project-kind text-primary">Semester Project</span>
-                  <span class="text-body-secondary small">October 2017</span>
+            <div class="experience-card" data-aos="zoom-in" data-aos-delay="800">
+              <div class="card-header">
+                <div class="role-info">
+                  <h3>Accident Alert System</h3>
+                  <h4>Semester Project</h4>
                 </div>
-                <h3 class="h5 fw-bold mb-3">Accident Alert System</h3>
-                <ul>
+                <span class="duration">October 2017</span>
+              </div>
+              <div class="card-body">
+                <ul class="achievements">
                   <li>Integrated <strong>Google Maps API</strong>, SQLite, call, and SMS services to create a real-time emergency response system.</li>
                   <li>Stored user details in <strong>SQLite</strong> for efficient data management and retrieval.</li>
                   <li>Implemented location services to detect the user's current location and find the <strong>nearest hospital</strong>.</li>
@@ -603,149 +694,165 @@
               </div>
             </div>
           </div>
-
         </div>
       </div>
-    </section>
 
-    <!-- ======= Education & Languages ======= -->
-    <section id="education" class="py-5">
-      <div class="container">
-        <h2 class="section-title">Education &amp; Languages</h2>
-        <div class="row g-4">
+    </section><!-- /Projects Section -->
 
-          <div class="col-lg-7">
-            <div class="card h-100">
-              <div class="card-body">
-                <div class="d-flex justify-content-between align-items-start gap-2 mb-1">
-                  <span class="project-kind text-primary">Education</span>
-                  <span class="text-body-secondary small">September 2016 - August 2020</span>
+    <!-- CV Section -->
+    <section id="cv" class="skills section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Download CV</h2>
+        <p>Three tailored versions of the same experience - pick the one that fits the role.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="skills-grid">
+          <div class="row g-4">
+            <div class="col-md-4" data-aos="flip-left" data-aos-delay="200">
+              <div class="skill-card cv-card">
+                <div class="skill-header">
+                  <i class="bi bi-file-earmark-person"></i>
+                  <h3>General CV</h3>
                 </div>
-                <h3 class="h5 fw-bold mb-1">BSCS (Bachelors of Computer Science)</h3>
-                <div class="timeline-company">Air University (Main Campus)</div>
-                <p class="timeline-meta mb-0">Islamabad, Pakistan &middot; CGPA: <strong>3.37</strong></p>
+                <p>Full profile: Golang and .NET experience, early roles, and every project.</p>
+                <a class="btn btn-primary" href="CV_M_Haseeb.pdf" target="_blank" rel="noopener"><i class="bi bi-download"></i>Open PDF</a>
+              </div>
+            </div>
+            <div class="col-md-4" data-aos="flip-left" data-aos-delay="300">
+              <div class="skill-card cv-card">
+                <div class="skill-header">
+                  <i class="bi bi-file-earmark-code"></i>
+                  <h3>Golang CV</h3>
+                </div>
+                <p>Focused on Go microservices, SDK libraries, concurrency, and MCP servers.</p>
+                <a class="btn btn-primary" href="Go_CV_Haseeb.pdf" target="_blank" rel="noopener"><i class="bi bi-download"></i>Open PDF</a>
+              </div>
+            </div>
+            <div class="col-md-4" data-aos="flip-left" data-aos-delay="400">
+              <div class="skill-card cv-card">
+                <div class="skill-header">
+                  <i class="bi bi-file-earmark-code"></i>
+                  <h3>.NET CV</h3>
+                </div>
+                <p>Focused on C#, ASP.NET Core (.NET 6-10), Azure Functions, and Clean Architecture.</p>
+                <a class="btn btn-primary" href="DotNET_CV_Haseeb.pdf" target="_blank" rel="noopener"><i class="bi bi-download"></i>Open PDF</a>
               </div>
             </div>
           </div>
+        </div>
+      </div>
+
+    </section><!-- /CV Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section light-background">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-4 g-lg-5">
 
           <div class="col-lg-5">
-            <div class="card h-100">
-              <div class="card-body">
-                <h3 class="h6 fw-bold text-uppercase mb-3" style="letter-spacing:.08em;">Languages</h3>
-                <p class="mb-2 small text-body-secondary fw-semibold">Native</p>
-                <div class="mb-3">
-                  <span class="chip chip-accent">Punjabi</span>
-                  <span class="chip chip-accent">Urdu</span>
+            <div class="info-box" data-aos="fade-up" data-aos-delay="200">
+              <h3>Contact Info</h3>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="icon-box"><i class="bi bi-envelope"></i></div>
+                <div class="content">
+                  <h4>Email Address</h4>
+                  <p><a href="mailto:mhaseebrwp@gmail.com">mhaseebrwp@gmail.com</a></p>
                 </div>
-                <p class="mb-2 small text-body-secondary fw-semibold">Other</p>
-                <div>
-                  <span class="chip">English - Intermediate</span>
-                  <span class="chip">Chinese - Beginner</span>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="350">
+                <div class="icon-box"><i class="bi bi-telephone"></i></div>
+                <div class="content">
+                  <h4>Phone Number</h4>
+                  <p><a href="tel:+923325524277">+92 332 5524277</a></p>
                 </div>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="icon-box"><i class="bi bi-github"></i></div>
+                <div class="content">
+                  <h4>GitHub</h4>
+                  <p><a href="https://github.com/haseeb-mhr" target="_blank" rel="noopener">@haseeb-mhr</a></p>
+                </div>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="450">
+                <div class="icon-box"><i class="bi bi-linkedin"></i></div>
+                <div class="content">
+                  <h4>LinkedIn</h4>
+                  <p><a href="https://www.linkedin.com/in/haseeb-mhr" target="_blank" rel="noopener">@haseeb-mhr</a></p>
+                </div>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="500">
+                <div class="icon-box"><i class="bi bi-facebook"></i></div>
+                <div class="content">
+                  <h4>Facebook</h4>
+                  <p><a href="https://www.facebook.com/muhammadhaseebisb" target="_blank" rel="noopener">@muhammadhaseebisb</a></p>
+                </div>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="550">
+                <div class="icon-box"><i class="bi bi-geo-alt"></i></div>
+                <div class="content">
+                  <h4>Location</h4>
+                  <p>Pakistan &middot; Remote &middot; Open to Relocate</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
+              <h3>Get In Touch</h3>
+              <p>
+                Email is the fastest way to reach me. For roles, a note about the team and the
+                stack tells me more than a job description does.
+              </p>
+              <div class="contact-cta">
+                <a class="btn" href="mailto:mhaseebrwp@gmail.com"><i class="bi bi-envelope"></i>Send an Email</a>
+                <a class="btn btn-alt" href="CV_M_Haseeb.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-person"></i>View CV</a>
               </div>
             </div>
           </div>
 
         </div>
       </div>
-    </section>
 
-    <!-- ======= CV Downloads ======= -->
-    <section id="cv" class="py-5 bg-body-tertiary border-top border-bottom">
-      <div class="container">
-        <h2 class="section-title">Download CV</h2>
-        <p class="section-lead">Three tailored versions of the same experience - pick the one that fits the role.</p>
-        <div class="row g-3">
-          <div class="col-md-4">
-            <div class="card h-100">
-              <div class="card-body d-flex flex-column">
-                <h3 class="h6 fw-bold"><i class="bi bi-file-earmark-person me-2 text-primary"></i>General CV</h3>
-                <p class="small text-body-secondary flex-grow-1">Full profile: Golang and .NET experience, early roles, and every project.</p>
-                <a class="btn btn-primary btn-sm" href="CV_M_Haseeb.pdf" target="_blank" rel="noopener">Open PDF</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card h-100">
-              <div class="card-body d-flex flex-column">
-                <h3 class="h6 fw-bold"><i class="bi bi-file-earmark-code me-2 text-primary"></i>Golang CV</h3>
-                <p class="small text-body-secondary flex-grow-1">Focused on Go microservices, SDK libraries, concurrency, and MCP servers.</p>
-                <a class="btn btn-outline-primary btn-sm" href="Go_CV_Haseeb.pdf" target="_blank" rel="noopener">Open PDF</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card h-100">
-              <div class="card-body d-flex flex-column">
-                <h3 class="h6 fw-bold"><i class="bi bi-file-earmark-code me-2 text-primary"></i>.NET CV</h3>
-                <p class="small text-body-secondary flex-grow-1">Focused on C#, ASP.NET Core (.NET 6-10), Azure Functions, and Clean Architecture.</p>
-                <a class="btn btn-outline-primary btn-sm" href="DotNET_CV_Haseeb.pdf" target="_blank" rel="noopener">Open PDF</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======= Contact ======= -->
-    <section id="contact" class="py-5">
-      <div class="container">
-        <h2 class="section-title">Contact</h2>
-        <div class="row g-4">
-          <div class="col-lg-6">
-            <div class="card h-100">
-              <div class="card-body">
-                <h3 class="h6 fw-bold text-uppercase mb-3" style="letter-spacing:.08em;">Reach Me</h3>
-                <a class="contact-link" href="mailto:mhaseebrwp@gmail.com">
-                  <i class="bi bi-envelope"></i>
-                  <span>mhaseebrwp@gmail.com</span>
-                </a>
-                <a class="contact-link" href="tel:+923325524277">
-                  <i class="bi bi-telephone"></i>
-                  <span>+92 332 5524277</span>
-                </a>
-                <div class="contact-link">
-                  <i class="bi bi-geo-alt"></i>
-                  <span>Pakistan &middot; Remote &middot; Open to Relocate</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="card h-100">
-              <div class="card-body">
-                <h3 class="h6 fw-bold text-uppercase mb-3" style="letter-spacing:.08em;">Social Networks</h3>
-                <a class="contact-link" href="https://github.com/haseeb-mhr" target="_blank" rel="noopener">
-                  <i class="bi bi-github"></i>
-                  <span>@haseeb-mhr</span>
-                </a>
-                <a class="contact-link" href="https://www.linkedin.com/in/haseeb-mhr" target="_blank" rel="noopener">
-                  <i class="bi bi-linkedin"></i>
-                  <span>@haseeb-mhr</span>
-                </a>
-                <a class="contact-link" href="https://www.facebook.com/muhammadhaseebisb" target="_blank" rel="noopener">
-                  <i class="bi bi-facebook"></i>
-                  <span>@muhammadhaseebisb</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    </section><!-- /Contact Section -->
 
   </main>
 
-  <footer class="py-4 border-top">
-    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2 text-body-secondary small">
-      <span>&copy; <span id="year">2026</span> Muhammad Haseeb. All rights reserved.</span>
-      <span>Software Engineer (L4) &middot; Islamabad, Pakistan</span>
+  <footer id="footer" class="footer dark-background">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>&copy; <span id="year">2026</span> <strong class="px-1 sitename">Muhammad Haseeb</strong> <span>All Rights Reserved</span></p>
+        <p class="footer-role">Software Engineer (L4) &middot; Islamabad, Pakistan</p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://github.com/haseeb-mhr" target="_blank" rel="noopener"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/haseeb-mhr" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a>
+        <a href="https://www.facebook.com/muhammadhaseebisb" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a>
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
     </div>
   </footer>
 
-  <button class="btn btn-primary btn-sm rounded-circle p-2 lh-1" id="backToTop" type="button" aria-label="Back to top">
-    <i class="bi bi-arrow-up fs-5"></i>
-  </button>
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
 
   <script type="application/ld+json">
   {
@@ -770,8 +877,19 @@
   }
   </script>
 
+  <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Site JS: runs before main.js so the counters get their computed values -->
   <script src="assets/js/cv.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
 </body>
 
 </html>
