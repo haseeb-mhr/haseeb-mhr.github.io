@@ -256,3 +256,210 @@
   margin-bottom: 0;
   color: color-mix(in srgb, var(--default-color), transparent 30%);
 }
+
+/*--------------------------------------------------------------
+# Tailored CV pages (/general/, /golang/, /csharp/)
+--------------------------------------------------------------*/
+
+/* These pages lead with the CV itself rather than a landing screen, so the
+   hero drops the template's full-viewport height. */
+.hero.hero-compact {
+  min-height: auto;
+  padding: 120px 0 40px;
+}
+
+.hero.hero-compact .content-wrapper {
+  max-width: 760px;
+}
+
+.hero.hero-compact .hero-title {
+  font-size: 2.75rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Which of the three versions this page is. */
+.cv-variant-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 2rem;
+  background: color-mix(in srgb, var(--accent-color), transparent 88%);
+  color: var(--accent-color);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Jump between the three versions without going back to the main page. */
+.cv-switch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.cv-switch .cv-switch-label {
+  font-size: 0.9rem;
+  color: color-mix(in srgb, var(--default-color), transparent 40%);
+}
+
+.cv-switch a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 2rem;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 80%);
+  color: var(--default-color);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cv-switch a:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+  background: color-mix(in srgb, var(--accent-color), transparent 92%);
+}
+
+/* Same switcher inside the off-canvas nav panel. */
+.navmenu .nav-cv-switch {
+  padding: 12px 20px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.navmenu .nav-cv-switch .nav-cv-label {
+  width: 100%;
+  font-family: var(--nav-font);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--nav-dropdown-color), transparent 30%);
+  margin-bottom: 4px;
+}
+
+.navmenu .nav-cv-switch a {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 2rem;
+  border: 1px solid color-mix(in srgb, var(--contrast-color), transparent 75%);
+  color: var(--nav-dropdown-color);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.navmenu .nav-cv-switch a:hover {
+  color: var(--nav-dropdown-hover-color);
+  border-color: var(--contrast-color);
+}
+
+/* Read-online + PDF pair on the main page's CV cards. */
+.skills .skills-grid .cv-card .cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skills .skills-grid .cv-card .cv-actions .btn.btn-ghost {
+  background-color: transparent;
+  color: var(--accent-color);
+  border: 2px solid color-mix(in srgb, var(--accent-color), transparent 60%);
+}
+
+.skills .skills-grid .cv-card .cv-actions .btn.btn-ghost:hover {
+  background-color: var(--accent-color);
+  color: var(--contrast-color);
+  border-color: var(--accent-color);
+}
+
+/*--------------------------------------------------------------
+# Responsive
+#
+# The template was built around short labels; this CV has paragraphs and long
+# date ranges, which its breakpoints do not account for.
+--------------------------------------------------------------*/
+
+/* The template pins About's focus cards to max-width:30% at every width, so on
+   a phone they become three unreadable one-word columns. Stack them instead. */
+@media (max-width: 767.98px) {
+  .about .about-content .skills-grid {
+    flex-direction: column;
+  }
+
+  .about .about-content .skills-grid .skill-item {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+}
+
+/* Two-up in the tablet band, where three still fit but are tight. */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .about .about-content .skills-grid .skill-item {
+    max-width: calc(50% - 8px);
+    flex: 1 1 calc(50% - 8px);
+  }
+}
+
+/* The template stacks the hero stats vertically below 576px, which pushes the
+   call-to-action off a phone screen. Three across reads fine at this size. */
+@media (max-width: 575.98px) {
+  .hero .hero-stats {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .hero .hero-stats .stat-item .purecounter,
+  .hero .hero-stats .stat-item .stat-plus,
+  .hero .hero-stats .stat-item .stat-static {
+    font-size: 1.6rem;
+  }
+
+  .hero .hero-stats .stat-item .stat-label {
+    font-size: 0.75rem;
+    text-align: center;
+  }
+
+  .hero .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* Role title and date pill share a row on desktop; on a phone the pill needs
+   its own line or the title is crushed to two characters per word. */
+@media (max-width: 767.98px) {
+  .resume .experience-section .experience-cards .experience-card .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .resume .experience-section .experience-cards .experience-card .card-header .duration {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .hero.hero-compact {
+    padding: 100px 0 30px;
+  }
+
+  .hero.hero-compact .hero-title {
+    font-size: 2.1rem;
+  }
+
+  .cv-switch {
+    gap: 0.5rem;
+  }
+}
+
+/* Long unbroken tokens (URLs, package names) must not force a sideways scroll. */
+.contact .info-box .info-item .content p,
+.resume .experience-section .experience-cards .experience-card .card-body li {
+  overflow-wrap: anywhere;
+}
