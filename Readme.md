@@ -2,7 +2,7 @@
 
 # My Digital CV
 
-A professional **online CV** for **Muhammad Haseeb** — Software Engineer (L4) — built on the
+A professional **online CV** for **Muhammad Haseeb** — Senior Software Engineer · SDKs, Code Generation & Developer Experience — built on the
 **BootstrapMade "Style"** template (Bootstrap 5.3.7), hosted on **GitHub Pages** at
 [haseeb-mhr.github.io](https://haseeb-mhr.github.io/).
 
@@ -12,26 +12,38 @@ A professional **online CV** for **Muhammad Haseeb** — Software Engineer (L4) 
 
 A single-page digital resume that mirrors the content of my PDF CVs:
 
-- **Hero** — job grade, headline, profile summary, and animated experience counters
-- **About** — profile, accomplishments timeline, and three focus areas (Golang, .NET, SDK/codegen)
-- **Skills** — Go, Python, C#/ASP.NET Core, SDK & code generation, architecture, cloud & DevOps,
-  databases, APIs, tooling
-- **Resume** — work experience (APIMatic.io, Alachisoft (Diyatech)), early experience /
+- **Hero** — role label, typing headline, profile summary, and animated experience counters
+- **About** — profile, accomplishments timeline, and three focus areas (SDKs & developer experience,
+  Go runtimes & tooling, C#/.NET code generation)
+- **Skills** — six badge groups: Languages · API & SDK tooling · Frameworks & runtimes ·
+  Quality & CI · Cloud & data · AI-assisted development
+- **Resume** — work experience (APIMatic, Alachisoft (maker of NCache)), early experience /
   internships (Elixir Technologies, 6-Di eLogic Solutions (NIC)), education, and languages
-- **Projects** — paid, final year, and semester projects (2017–2021) with full detail
+- **Projects** — two selected projects: ICT Crime Management System (paid, 2021) and the Arabic
+  speech synthesis and recognition final-year project (2019–20)
 - **Download CV** — general, Golang-focused, and .NET-focused PDFs
 - **Contact** — email, phone, location, and social links
 
 ## 📥 CV versions
 
-| Version | File |
-|---|---|
-| General | [`CV_M_Haseeb.pdf`](CV_M_Haseeb.pdf) |
-| Golang | [`Go_CV_Haseeb.pdf`](Go_CV_Haseeb.pdf) |
-| .NET | [`DotNET_CV_Haseeb.pdf`](DotNET_CV_Haseeb.pdf) |
+| Version | Headline | File |
+|---|---|---|
+| General | SDKs & Developer Experience | [`CV_M_Haseeb.pdf`](CV_M_Haseeb.pdf) |
+| Golang | Go runtimes & tooling | [`Go_CV_Haseeb.pdf`](Go_CV_Haseeb.pdf) |
+| .NET | C#/.NET code generation | [`DotNET_CV_Haseeb.pdf`](DotNET_CV_Haseeb.pdf) |
 
 > The .NET CV is stored as `DotNET_CV_Haseeb.pdf` rather than `.NET_CV_Haseeb.pdf` — files whose
 > names begin with a dot are not published by GitHub Pages.
+
+All three are exported from one master, `cv-master.md`, which lives in the parent folder beside the
+variant notes (`cv-general.md`, `cv-go.md`, `cv-dotnet.md`). Also in that folder, `verify_cv_pdf.py`
+checks the exported PDFs: it runs `pdftotext` and fails on broken ligatures, stale claims, missing
+per-variant keywords, or a third page.
+
+```bash
+python ../verify_cv_pdf.py                      # the exports next to the script
+python ../verify_cv_pdf.py DotNET_CV_Haseeb.pdf # one file (variant inferred from the name)
+```
 
 ## 🗂 Structure
 
@@ -77,21 +89,22 @@ one-word columns on a phone.
 Each PDF has a matching page at a clean URL, so a CV can be shared as a link rather than a
 download:
 
-| Version | Page | PDF |
-|---|---|---|
-| General | [`/general/`](general/) | `CV_M_Haseeb.pdf` |
-| Golang | [`/golang/`](golang/) | `Go_CV_Haseeb.pdf` |
-| .NET / C# | [`/csharp/`](csharp/) | `DotNET_CV_Haseeb.pdf` |
+| Version | Headline | Page | PDF |
+|---|---|---|---|
+| General | SDKs & Developer Experience | [`/general/`](general/) | `CV_M_Haseeb.pdf` |
+| Golang | Go runtimes & tooling | [`/golang/`](golang/) | `Go_CV_Haseeb.pdf` |
+| .NET / C# | C#/.NET code generation | [`/csharp/`](csharp/) | `DotNET_CV_Haseeb.pdf` |
 
 The `#cv` section on the main page links to all three (**Read Online** / **PDF**), and each page
 carries a switcher to the other two plus a link back to the full profile — in the hero and in the
 nav panel.
 
-**These pages render their own PDF's content, not the main page's.** The three CVs genuinely differ
-in role label, profile summary, skills, APIMatic bullets, and accomplishments; only Alachisoft,
-early experience, education, projects, and languages are shared. The main `index.html` is the
-superset profile and is deliberately richer than any single PDF. If you revise a PDF, revise the
-matching page — they are not generated from each other.
+**These pages render their own PDF's content, not the main page's.** The three variants come from
+the same master and differ in role label, typing headline, skills grouping and APIMatic bullet
+order; the profile, Alachisoft, early experience, education, projects, and languages are shared.
+The main `index.html` is the superset profile (it adds the About focus areas and the `#cv`
+switcher). If you revise the master, revise the pages and re-export the PDFs — nothing is
+generated from anything else.
 
 Child pages resolve assets with `../`, and rely on `.nojekyll` + directory `index.html` for the
 clean URLs. They do not load `typed.js` (no `.typed` element on them).
@@ -116,7 +129,8 @@ PureCounter reads `data-purecounter-end` at that moment. Two related gotchas:
 
 - A trailing `+` cannot live inside a `.purecounter` span — PureCounter overwrites the span's text
   as it animates. It sits in a sibling `.stat-plus` instead.
-- A decimal end value renders as `337`, not `3.37`, so the CGPA is a static `.stat-static` span.
+- A decimal end value renders as `337`, not `3.37`; any decimal stat must be a static `.stat-static`
+  span (the class stays in `custom.css` even though every current stat is an integer).
 
 ## 🎬 The AOS caveat
 
@@ -144,6 +158,10 @@ All CV content is plain HTML. The main page is grouped by section (`#hero`, `#ab
 `#skills`, `#resume`, `#projects`, `#contact`). Edit the relevant block, and replace the matching
 PDF in the repo root when a CV is revised. The `Person` JSON-LD block at the foot of `index.html`
 duplicates a few facts (job title, employer, languages, social links) — keep it in step.
+
+Skill badges are the one place wording is load-bearing: the sibling `job-crawler` reads every
+`.skill-badge` text, the `data-typed-items` headline, the `<h3>` role titles and
+`data-years-since` to build its profile, so rename a badge there too if you rename it here.
 
 Shared blocks (early experience, education, projects, languages, contact) are duplicated across
 the four pages by design — it is a static site with no include mechanism. Changing one of those
